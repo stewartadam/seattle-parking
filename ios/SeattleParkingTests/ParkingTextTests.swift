@@ -1,7 +1,7 @@
 import XCTest
 @testable import SeattleParking
 
-// Mirrors the formatting and blockfaceSchedule tests in test/parking.test.js.
+// Formatting and schedule text.
 final class ParkingTextTests: XCTestCase {
     func testStreetExpandsAbbreviationsForSpeech() {
         XCTAssertEqual(ParkingText.street("BROADWAY E BETWEEN E OLIVE WAY AND E THOMAS ST"),

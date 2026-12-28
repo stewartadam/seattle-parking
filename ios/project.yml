@@ -60,13 +60,15 @@ targets:
       testTargets:
         - SeattleParkingTests
   # Unit tests for the parking rules (Parking/), run in the iOS Simulator.
-  # They mirror the server's tests in test/ and use its recorded city data.
+  # They use recorded city data from SeattleParkingTests/Fixtures.
   SeattleParkingTests:
     type: bundle.unit-test
     platform: iOS
     sources:
-      - SeattleParkingTests
-      - path: ../test/fixtures
+      - path: SeattleParkingTests
+        excludes:
+          - Fixtures
+      - path: SeattleParkingTests/Fixtures
         buildPhase: resources
     dependencies:
       - target: SeattleParking

@@ -1,7 +1,7 @@
 import XCTest
 @testable import SeattleParking
 
-// Mirrors test/schedule.test.js.
+// Seattle-time clock and schedule helpers.
 final class ClockTests: XCTestCase {
     func testParsesSDOTClockText() {
         XCTAssertEqual(Clock.parse("08AM"), 480)
