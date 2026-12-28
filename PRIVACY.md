@@ -1,8 +1,8 @@
-# Seattle Parking privacy policy
+# Seattle Parking Zones privacy policy
 
-Last updated: November 23, 2026
+Last updated: December 28, 2026
 
-Seattle Parking looks up street parking rules in Seattle. This page explains what the iPhone app does with your information.
+The Seattle Parking Zones app looks up street parking rules in Seattle. This page explains what the app does with your information.
 
 ## What the app uses
 
