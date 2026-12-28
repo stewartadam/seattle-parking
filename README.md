@@ -41,6 +41,8 @@ Rules are evaluated at the current Seattle time: paid parking outside its hours 
 
 **Known gaps.** The city data doesn't include the hours for most "time limited" blocks or for RPZ visitor limits on individual blocks, so those answers say to check the sign. Temporary no-parking signs, special events and street cleaning aren't covered. Always check the posted signs.
 
+The Seattle Parking Zones app is not affiliated with or endorsed by the City of Seattle.
+
 ## AI disclosure
 
 This app, its code and this README were written largely by Claude, Anthropic's AI assistant, with Stewart Adam directing, reviewing and testing the work.
