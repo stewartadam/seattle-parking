@@ -1,6 +1,6 @@
 import Foundation
 
-// The three questions the app answers, ported from src/parking.js:
+// The three questions the app answers:
 //   here()   "What are the parking rules where I am?"
 //   nearby() "Where's the nearest place I can park?"
 //   area()   every block side around a point, for coloring the map

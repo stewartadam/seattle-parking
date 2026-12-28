@@ -5,13 +5,11 @@ on:
   pull_request:
     paths:
       - 'ios/**'
-      - 'test/fixtures/**'
       - '.github/workflows/ios.yml'
   push:
     branches: [main]
     paths:
       - 'ios/**'
-      - 'test/fixtures/**'
       - '.github/workflows/ios.yml'
   workflow_dispatch:
 

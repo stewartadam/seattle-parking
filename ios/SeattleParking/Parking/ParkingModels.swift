@@ -1,8 +1,6 @@
 import Foundation
 
-// The answers the app shows and Siri reads. They match the JSON the
-// self-hosted server returns (src/parking.js), so the server's /api/here and
-// /api/nearby and this app say the same thing.
+// The answers the app shows and Siri reads.
 
 struct Coordinate: Codable, Hashable, Sendable {
     let lat: Double

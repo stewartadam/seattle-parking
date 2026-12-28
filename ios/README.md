@@ -2,7 +2,7 @@
 
 A small iOS app that lets Siri answer parking questions using the phone's location, with no Shortcuts setup and no server needed.
 
-The app keeps a copy of the City of Seattle's street parking data on the phone (about 46,000 block sides, about a 3 MB download and 10 MB on disk) and refreshes it every week, so answers work without a connection. It downloads the copy on first launch, and the first question waits for that download. Your location never leaves the phone. The parking rules are a Swift port of the server's `src/parking.js`, in `SeattleParking/Parking/`, and give the same answers.
+The app keeps a copy of the City of Seattle's street parking data on the phone (about 46,000 block sides, about a 3 MB download and 10 MB on disk) and refreshes it every week, so answers work without a connection. It downloads the copy on first launch, and the first question waits for that download. Your location never leaves the phone. The parking rules live in `SeattleParking/Parking/`.
 
 Answers are kept short because you're probably driving: Siri says only the closest street (no cross streets) and its rules, and the card on screen shows the rest.
 
@@ -42,7 +42,7 @@ Settings also shows when the city data was last updated, with an **Update Now** 
 
 ## Tests
 
-The parking rules have unit tests in `SeattleParkingTests/`. They check the same cases as the server's tests in `test/`, using the same recorded Capitol Hill data, so the app and the server keep giving the same answers.
+The parking rules have unit tests in `SeattleParkingTests/`. Some use recorded Capitol Hill city data in `SeattleParkingTests/Fixtures/`.
 
 GitHub runs them automatically on every pull request that touches `ios/`, in an iPhone simulator, and shows a green check or a red cross on the pull request. Nothing needs setting up.
 
@@ -53,7 +53,7 @@ To run them yourself on the Mac:
 3. Choose **Product › Test** (or press Command-U). The simulator opens briefly while they run.
 4. Open the Test navigator (the diamond icon in the left sidebar, or Command-6) to see each test with a green or red mark.
 
-If you change a rule in `src/parking.js`, change the Swift copy in `SeattleParking/Parking/` too, and add a test on both sides.
+If you change a rule in `SeattleParking/Parking/`, add a test for it.
 
 ## CarPlay
 

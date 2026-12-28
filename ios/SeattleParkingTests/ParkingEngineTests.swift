@@ -1,8 +1,7 @@
 import XCTest
 @testable import SeattleParking
 
-// Mirrors the describeHere / findParking / describeArea tests in
-// test/parking.test.js, answered from the recorded Capitol Hill blocks.
+// here(), nearby() and area(), answered from the recorded Capitol Hill blocks.
 final class ParkingEngineTests: XCTestCase {
     /// Tuesday, October 6 2026, 10 AM.
     let tuesdayMorning = seattle(6, 10)

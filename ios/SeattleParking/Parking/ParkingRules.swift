@@ -1,9 +1,6 @@
 import Foundation
 
-// The parking rules for one side of one block, ported from the server's
-// src/parking.js, src/schedule.js and src/geo.js. Keep the two in step: the
-// server still answers Siri Shortcuts, ChatGPT and MCP, and both should say
-// the same thing for the same block.
+// The parking rules for one side of one block.
 
 // MARK: - One block side's data
 
@@ -450,7 +447,7 @@ enum ParkingSchedule {
 
 // MARK: - Rules right now
 
-/// A blockface's rules evaluated at one moment (src/parking.js evaluateBlockface).
+/// A blockface's rules evaluated at one moment.
 struct BlockfaceStatus: Sendable {
     var street: String
     var streetLabel: String

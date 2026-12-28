@@ -1,7 +1,7 @@
 import XCTest
 @testable import SeattleParking
 
-// Mirrors the evaluateBlockface tests in test/parking.test.js.
+// Evaluating one block side's rules at a moment.
 final class BlockfaceStatusTests: XCTestCase {
     let paid = rules(paidBroadway)
 

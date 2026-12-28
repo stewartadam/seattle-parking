@@ -2,12 +2,11 @@ import Foundation
 import XCTest
 @testable import SeattleParking
 
-// Helpers shared by the tests: build city data the way the server's tests do
-// (plain SDOT attribute dictionaries), pick a moment in Seattle time, and load
-// the recorded Capitol Hill responses in test/fixtures (shared with the
-// server's tests, so both are checked against the same data).
+// Helpers shared by the tests: build city data from plain SDOT attribute
+// dictionaries, pick a moment in Seattle time, and load the recorded Capitol
+// Hill responses in Fixtures/.
 
-/// SDOT attributes, written like the server tests' plain objects.
+/// SDOT attributes, as plain key/value pairs.
 func rules(_ attributes: [String: Any?]) -> BlockfaceRules {
     var a: GISAttributes = [:]
     for (key, value) in attributes {
@@ -42,7 +41,7 @@ func status(_ b: BlockfaceRules, _ now: SeattleTime, permitZone: String? = nil,
     BlockfaceStatus(b, at: now, permitZone: permitZone, rpzHours: rpzHours)
 }
 
-/// The paid Broadway block the server tests use: $1 then $2.50, 8 AM–10 PM weekdays, 2-hour limit.
+/// A paid Broadway block: $1 then $2.50, 8 AM–10 PM weekdays, 2-hour limit.
 let paidBroadway: [String: Any?] = [
     "UNITDESC": "BROADWAY E BETWEEN E OLIVE WAY AND E THOMAS ST",
     "SIDE": "W",
@@ -60,15 +59,15 @@ func merged(_ base: [String: Any?], _ changes: [String: Any?]) -> [String: Any?]
 
 private final class FixtureBundleMarker {}
 
-/// A recorded City of Seattle response from test/fixtures.
+/// A recorded City of Seattle response from Fixtures/.
 func fixture(_ name: String) throws -> Data {
     let parts = name.split(separator: ".").map(String.init)
     if let url = Bundle(for: FixtureBundleMarker.self).url(forResource: parts[0], withExtension: parts[1]) {
         return try Data(contentsOf: url)
     }
     // Not bundled (e.g. compiled outside Xcode): read it from the repository.
-    let repo = URL(fileURLWithPath: #filePath).deletingLastPathComponent().deletingLastPathComponent().deletingLastPathComponent()
-    return try Data(contentsOf: repo.appendingPathComponent("test/fixtures/\(name)"))
+    let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
+    return try Data(contentsOf: folder.appendingPathComponent("Fixtures/\(name)"))
 }
 
 /// The recorded blocks around 14th Ave E & E Republican St (Capitol Hill),
