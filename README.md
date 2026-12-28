@@ -3,7 +3,7 @@
 [![ios](https://github.com/stewartadam/seattle-parking/actions/workflows/ios.yml/badge.svg?branch=main)](https://github.com/stewartadam/seattle-parking/actions/workflows/ios.yml)
 [![test](https://github.com/stewartadam/seattle-parking/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/stewartadam/seattle-parking/actions/workflows/test.yml)
 
-<a href="https://apps.apple.com/us/app/seattle-parking-zones/id6836030651"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+<a href="https://apps.apple.com/us/app/seattle-parking-zones/id6836030651"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
 
 Ask your phone, by voice:
 
