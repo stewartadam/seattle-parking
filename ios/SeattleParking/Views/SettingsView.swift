@@ -58,7 +58,7 @@ struct SettingsView: View {
                 }
 
                 Section {} footer: {
-                    Text("Seattle Parking is not affiliated with or endorsed by the City of Seattle. It uses the city's public parking data, which can be incomplete.\n\nParking info is for reference only and may be out of date. Always follow posted signs.")
+                    Text("The Seattle Parking Zones app is not affiliated with or endorsed by the City of Seattle. It uses the city's public parking data, which can be incomplete.\n\nParking info is for reference only and may be out of date. Always follow posted signs.")
                 }
             }
             .navigationTitle("Settings")
