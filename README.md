@@ -5,9 +5,9 @@
 [![License: MIT](https://img.shields.io/github/license/stewartadam/seattle-parking)](LICENSE)
 [![App Store version](https://img.shields.io/itunes/v/6836030651?label=App%20Store)](https://apps.apple.com/us/app/seattle-parking-zones/id6836030651)
 
-<a href="https://apps.apple.com/us/app/seattle-parking-zones/id6836030651"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
-
 **Seattle Parking Zones** is a free iPhone app that tells you where you can park in Seattle, and for how long, using the City of Seattle's own street parking data. Ask Siri while you drive, or look at the map.
+
+<a href="https://apps.apple.com/us/app/seattle-parking-zones/id6836030651"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
 
 - **"Parking rules here in Seattle Parking"**: Siri says the rules on the street you're on, for example "free, 2-hour limit without a zone 4 permit", and shows both sides of the block on screen.
 - **"Find parking with Seattle Parking"**: Siri says the closest legal spot and offers directions. Add a stay ("for two hours", "overnight", "until a certain time") or a place ("near a place") to narrow it down.
