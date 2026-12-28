@@ -2,6 +2,7 @@
   "name": "seattle-parking",
   "version": "1.0.0",
   "description": "Ask Siri or ChatGPT about Seattle street parking: rules where you are and the nearest place you can park.",
+  "license": "MIT",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
