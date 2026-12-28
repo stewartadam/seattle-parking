@@ -3,6 +3,7 @@
 [![ios](https://github.com/stewartadam/seattle-parking/actions/workflows/ios.yml/badge.svg?branch=main)](https://github.com/stewartadam/seattle-parking/actions/workflows/ios.yml)
 [![test](https://github.com/stewartadam/seattle-parking/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/stewartadam/seattle-parking/actions/workflows/test.yml)
 [![License: MIT](https://img.shields.io/github/license/stewartadam/seattle-parking)](LICENSE)
+[![App Store version](https://img.shields.io/itunes/v/6836030651?label=App%20Store)](https://apps.apple.com/us/app/seattle-parking-zones/id6836030651)
 
 <a href="https://apps.apple.com/us/app/seattle-parking-zones/id6836030651"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
 
