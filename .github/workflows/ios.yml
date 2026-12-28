@@ -1,12 +1,12 @@
 # Builds the iPhone app and runs its unit tests in the iOS Simulator.
 # Unsigned: no Apple account or secrets needed.
 name: ios
+#
+# build-and-test is a required check, so it must report on every pull request.
+# Pull requests that don't touch the app skip it (a skipped job counts as
+# passed) instead of leaving the check waiting forever.
 on:
   pull_request:
-    paths:
-      - 'ios/**'
-      - 'test/fixtures/**'
-      - '.github/workflows/ios.yml'
   push:
     branches: [main]
     paths:
@@ -21,7 +21,33 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  changes:
+    runs-on: ubuntu-latest
+    outputs:
+      ios: ${{ steps.diff.outputs.ios }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - id: diff
+        name: Did this change touch the app?
+        run: |
+          if [ "${{ github.event_name }}" != "pull_request" ]; then
+            echo "ios=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          changed=$(git diff --no-renames --name-only "${{ github.event.pull_request.base.sha }}...${{ github.event.pull_request.head.sha }}")
+          echo "$changed"
+          if echo "$changed" | grep -qE '^(ios/|test/fixtures/|\.github/workflows/ios\.yml$)'; then
+            echo "ios=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ios=false" >> "$GITHUB_OUTPUT"
+          fi
+
   build-and-test:
+    needs: changes
+    # Skip only on a definite "no": if the changes job fails, still build.
+    if: ${{ !cancelled() && needs.changes.outputs.ios != 'false' }}
     runs-on: macos-26
     timeout-minutes: 30
     defaults:
